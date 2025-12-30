@@ -1,0 +1,5 @@
+{
+  "name": "AZ kviz",
+  "description": "Digitální adaptace populární soutěže AZ Kvíz pro dva týmy s dynamickým generováním otázek pomocí Gemini AI.",
+  "requestFramePermissions": []
+}
